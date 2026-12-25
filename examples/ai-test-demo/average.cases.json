@@ -46,6 +46,29 @@
                 1
             ],
             "expected": 0
+        },
+        {
+            "name": "Сценарий 1",
+            "values": [
+                2,
+                4
+            ],
+            "expected": 3
+        },
+        {
+            "name": "Сценарий 2",
+            "values": [
+                -4,
+                -2
+            ],
+            "expected": -3
+        },
+        {
+            "name": "Сценарий 3",
+            "values": [
+                7
+            ],
+            "expected": 7
         }
     ]
 }
